@@ -1,15 +1,15 @@
-# projeception
+## projeception
 
 Ceci est un projet consistant à concevoir un logiciel permettant de gérer les différents projets d'Open Innovation des étudiants de l'EPSI
 
-## Groupe sur le projet
+### Groupe sur le projet
 
 ----------------------------
 
 - Kevin LEBEAU : <https://github.com/kevmorlo>
 - Augustin DUVAL : <https://github.com/Flys3r>
 
-## Langages utilisés
+### Langages utilisés
 
 ----------------------------
 
@@ -17,7 +17,7 @@ Ceci est un projet consistant à concevoir un logiciel permettant de gérer les 
 - HTML
 - CSS
 
-## Framework utilisés
+### Framework utilisés
 
 - Laravel
 - Tailwind
