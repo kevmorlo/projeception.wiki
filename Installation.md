@@ -1,12 +1,10 @@
-## Installation du projet
-
-### Prérequis
+## Prérequis
 
 - Laravel
 - Composer (Laravel)
 - Node (facultatif)
 
-### Installation
+## Installation
 
 1. Importez les dépendances Composer du projet avec la commande : 
 ```bash
