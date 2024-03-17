@@ -20,3 +20,7 @@ npm install
 ```bash
 php artisan serve
 ```
+6. Créez un lien symbolique pour héberger les fichiers des utilisateurs : 
+```bash
+php artisan storage:link
+```
