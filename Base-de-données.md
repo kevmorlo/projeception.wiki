@@ -2,8 +2,8 @@
 
 ### Modèle Conceptuel de données
 
-![Modèle Conceptuel de données](https://github.com/kevmorlo/projeception/assets/79797678/1fe20137-7c21-4852-b7b9-46516e564c14)
+![Modèle Conceptuel de données](https://github.com/kevmorlo/projeception/assets/79797678/818c419d-4daa-4c79-8fe9-ad7c3152f1f9)
 
 ### Modèle Physique de données
 
-![Modèle Physique de données](https://github.com/kevmorlo/projeception/assets/79797678/8e7111d5-3001-4b8d-a6ce-7b94da6ffa61)
+![Modèle Physique de données](https://github.com/kevmorlo/projeception/assets/79797678/e9f7f2c4-cac5-4569-b042-f5ad7c6d0b30)
