@@ -14,8 +14,8 @@ Ceci est un projet consistant à concevoir un logiciel permettant de gérer les 
 ----------------------------
 
 - PHP
-- HTML
-- CSS
+- JavaScript
+- Vue
 
 ### Framework utilisés
 
