@@ -17,7 +17,7 @@ Le projet est accessible ici : [https://projeception.lery.cc/](https://projecept
 - JavaScript
 - Vue
 
-### Framework utilisés
+### Frameworks utilisés
 
 - Laravel
 - Tailwind
