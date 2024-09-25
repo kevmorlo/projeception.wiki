@@ -10,6 +10,8 @@ Le projet est accessible ici : [https://projeception.lery.cc/](https://projecept
 
 - Kevin LEBEAU : <https://github.com/kevmorlo>
 - Augustin DUVAL : <https://github.com/Flys3r>
+- Wesley GOARANT : <https://github.com/Wesleydu29>
+- Diana DUMITRESCU : <https://github.com/io2944>
 
 ### Langages utilisés
 
